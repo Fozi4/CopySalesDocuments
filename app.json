@@ -1,0 +1,75 @@
+{
+    "id": "3aa455de-08df-4401-893d-ab411f1d4c0a",
+    "name": "ALProject2",
+    "publisher": "Default Publisher",
+    "version": "1.0.0.0",
+    "brief": "",
+    "description": "",
+    "privacyStatement": "",
+    "EULA": "",
+    "help": "",
+    "url": "",
+    "logo": "",
+    "dependencies": [
+        {
+            "id": "b3780cd9-f8f8-4a83-a4d5-0c2ad87b28af",
+            "name": "Sustainability",
+            "publisher": "Microsoft",
+            "version": "26.0.30643.43177"
+        },
+        {
+            "id": "29074f42-3b2f-47d0-91d3-6b5152605fa2",
+            "name": "SMART Core",
+            "publisher": "SMART business LLC",
+            "version": "1.14.121594.251219"
+        },
+        {
+            "id": "3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c",
+            "name": "Subscription Billing",
+            "publisher": "Microsoft",
+            "version": "26.0.30643.43177"
+        },
+        {
+            "id": "a40fae3c-cff0-4dc9-9627-95f90837f3d1",
+            "name": "SMART Core Localization for Ukraine",
+            "publisher": "SMART business LLC",
+            "version": "1.14.121594.251219"
+        },
+        {
+            "id": "dd3f226b-40bf-4b3c-9988-9b1e0f74edd8",
+            "name": "Sales Lines Suggestions",
+            "publisher": "Microsoft",
+            "version": "26.0.30643.43177"
+        },
+        {
+            "id": "bc810a53-55c4-42f4-a055-f0ee581eb2d2",
+            "name": "STGLOBAL",
+            "publisher": "SMART business LLC",
+            "version": "1.0.121645.3"
+        },
+        {
+            "id": "ec255f57-31d0-4ca2-b751-f2fa7c745abb",
+            "name": "Shopify Connector",
+            "publisher": "Microsoft",
+            "version": "26.0.30643.43177"
+        }
+    ],
+    "screenshots": [],
+    "platform": "26.0.0.0",
+    "application": "26.0.30643.43177",
+    "idRanges": [
+        {
+            "from": 50100,
+            "to": 50149
+        }
+    ],
+    "resourceExposurePolicy": {
+        "allowDebugging": true,
+        "allowDownloadingSource": true,
+        "includeSourceInSymbolFile": true
+    },
+    "runtime": "15.0",
+    "features": [
+        "NoImplicitWith"
+    ]
+}
